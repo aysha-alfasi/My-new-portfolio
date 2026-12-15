@@ -65,7 +65,7 @@ function AboutMe() {
         <div className="about-text-and-toggles">
           <p className="about-text">
             I like to code
-            and design useful and nice ideas 🎀, And I’m a writer{" "}
+            and design useful and nice ideas 🎀, and I’m a writer{" "}
             <span className="pink-s">♥</span>. My native language is Arabic
             العربية
           </p>
