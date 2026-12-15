@@ -66,7 +66,7 @@ function AboutMe() {
           <p className="about-text">
             I like to code
             and design useful and nice ideas 🎀, and I’m a writer{" "}
-            <span className="pink-s">♥</span>. By training, I’m a law graduate and PhD student in International Relations. If that’s what brought you here, the Academic button up top leads the way ↗
+            <span className="pink-s">♥</span>. By training, I’m a law graduate and PhD student in International Relations. If that’s what brought you here, the Academic button up top leads the way☝️
           </p>
 
           <p className="extra-facts">
