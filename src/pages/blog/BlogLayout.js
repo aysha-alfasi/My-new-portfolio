@@ -24,10 +24,10 @@ function BlogLayout() {
           rel="noopener noreferrer"
           className="portfolio-button"
         >
-          My portfolio
+          Academic
         </Link>
         <NavLink
-          to="/"
+          to="https://academic.aishense.com/"
           className={({ isActive }) => (isActive ? "active-link" : "")}
           end
         >
