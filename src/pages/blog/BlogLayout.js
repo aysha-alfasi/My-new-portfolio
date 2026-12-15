@@ -19,7 +19,7 @@ function BlogLayout() {
     >
       <nav className="blog-nav">
         <Link
-          to="/portfolio"
+          to="https://academic.aishense.com/"
           target="_blank"
           rel="noopener noreferrer"
           className="portfolio-button"
@@ -27,7 +27,7 @@ function BlogLayout() {
           Academic
         </Link>
         <NavLink
-          to="https://academic.aishense.com/"
+          to="/"
           className={({ isActive }) => (isActive ? "active-link" : "")}
           end
         >
